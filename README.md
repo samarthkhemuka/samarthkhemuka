@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Samarth Khemuka 👋
 
-<!--
-**samarthkhemuka/samarthkhemuka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Full Stack Developer
 
-Here are some ideas to get you started:
+BCA Graduate (2025)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+- Java
+- JavaScript
+- React.js
+- MySQL
+- HTML/CSS
+- Node.js
+- Git
+
+### Projects
+- E-Commerce Backend System
+- Car Rental Portal
+- Personal Portfolio
+
+### Contact
+Email: krishnakhemuka026@gmail.com
+LinkedIn: (Add your LinkedIn after creating it)
